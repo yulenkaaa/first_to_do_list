@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap");
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  background: linear-gradient(180deg, rgba(87, 110, 245, 0.9098039216), #f5f5f5, rgba(24, 17, 17, 0.9098039216));
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.wrapper .container {
+  width: 420px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 2px solid #000;
+}
+@media (max-width: 600px) {
+  .wrapper .container {
+    width: 350px;
+    margin: 50px;
+    font-size: 14px;
+  }
+}
+.wrapper .container .input_block {
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 600px) {
+  .wrapper .container .input_block {
+    justify-content: space-evenly;
+    gap: 10px;
+  }
+}
+@media (max-width: 500px) {
+  .wrapper .container .input_block {
+    flex-wrap: wrap;
+  }
+}
+.wrapper .container .input_block input {
+  padding: 5px 70px;
+  border: 2px solid #000;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .wrapper .container .input_block input {
+    padding: 3px 40px;
+  }
+}
+.wrapper .container .button button {
+  background-color: rgb(137, 255, 137);
+  font-weight: bold;
+  padding: 5px 40px;
+  box-shadow: 3px 4px 20px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .wrapper .container .button button {
+    padding: 3px 30px;
+  }
+}
+.wrapper .container span {
+  font-size: 14px;
+  color: red;
+}
+.wrapper .container .list_block {
+  padding-top: 30px;
+}
+.wrapper .container .list_item {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0px;
+}
+.wrapper .container .list_button {
+  display: flex;
+  gap: 5px;
+}
+.wrapper .container .complete button {
+  font-weight: bold;
+  color: blue;
+  background-color: rgb(190, 190, 255);
+  padding: 5px 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+.wrapper .container .complete button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (max-width: 600px) {
+  .wrapper .container .complete button {
+    padding: 3px 10px;
+    font-size: 12px;
+  }
+}
+.wrapper .container .delete button {
+  padding: 5px 20px;
+  font-weight: bold;
+  color: rgb(240, 27, 27);
+  background-color: rgb(255, 173, 173);
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .wrapper .container .delete button {
+    padding: 3px 10px;
+    font-size: 12px;
+  }
+}
+.wrapper .container .result_block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0px;
+}
+.wrapper .container .result_text {
+  font-size: 14px;
+}
+.wrapper .container .delete_all button {
+  padding: 5px 54px;
+  font-weight: bold;
+  color: rgb(240, 27, 27);
+  background-color: rgb(255, 173, 173);
+  cursor: pointer;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .wrapper .container .delete_all button {
+    padding: 3px 30px;
+  }
+}
+@media (max-width: 500px) {
+  .wrapper .container .delete_all button {
+    padding: 3px 20px;
+  }
+}/*# sourceMappingURL=style.css.map */

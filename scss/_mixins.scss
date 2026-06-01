@@ -1,0 +1,23 @@
+
+@mixin flex{
+  display: flex; 
+  justify-content: space-between;
+}
+@mixin red_btn{
+  font-weight: bold; 
+  color: rgb(240, 27, 27); 
+  background-color: rgb(255, 173, 173); 
+  cursor: pointer;
+}
+@mixin green_btn{
+  background-color: rgb(137, 255, 137); 
+  font-weight: bold; 
+}
+@mixin blue_btn{
+  font-weight: bold; 
+  color: blue; 
+  background-color: rgb(190, 190, 255);
+}
+
+
+
